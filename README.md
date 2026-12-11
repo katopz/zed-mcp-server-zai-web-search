@@ -81,3 +81,15 @@ cargo build
 ## License
 
 Apache-2.0
+## Citation
+
+If you use zed-mcp-server-zai-web-search in your work, cite it:
+
+```bibtex
+@misc{zed-mcp-server-zai-web-search-2026,
+    author={RIIR AI},
+    title={{zed-mcp-server-zai-web-search}},
+    year={2026},
+    howpublished={\url{https://github.com/katopz/zed-mcp-server-zai-web-search}},
+}
+```
